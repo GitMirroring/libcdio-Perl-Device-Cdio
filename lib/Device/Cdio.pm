@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.7;
 #
-#    $Id: Cdio.pm,v 1.1 2006/02/08 05:06:08 rocky Exp $
+#    $Id: Cdio.pm,v 1.1.1.1 2006/02/08 05:06:08 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
 #
@@ -40,7 +40,7 @@ use vars qw($VERSION $revision @EXPORT_OK @EXPORT @ISA %drivers);
 use perlcdio;
 use Device::Cdio::Util qw( _check_arg_count _extra_args _rearrange );
 
-$revision = '$Id: Cdio.pm,v 1.1 2006/02/08 05:06:08 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.1.1.1 2006/02/08 05:06:08 rocky Exp $';
 
 use warnings;
 use strict;

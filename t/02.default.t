@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 02.default.t,v 1.1 2006/02/08 05:06:09 rocky Exp $
+# $Id: 02.default.t,v 1.1.1.1 2006/02/08 05:06:09 rocky Exp $
 
 # Test getting default device
 

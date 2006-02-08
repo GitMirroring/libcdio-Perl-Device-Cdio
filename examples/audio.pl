@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: audio.pl,v 1.1 2006/02/08 05:06:09 rocky Exp $
+#$Id: audio.pl,v 1.1.1.1 2006/02/08 05:06:09 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
 #
@@ -33,7 +33,7 @@ use vars qw($0 $program $pause %opts);
 
 use strict;
 
-my $vcid ='$Id: audio.pl,v 1.1 2006/02/08 05:06:09 rocky Exp $';
+my $vcid ='$Id: audio.pl,v 1.1.1.1 2006/02/08 05:06:09 rocky Exp $';
 
 sub init() {
   use File::Basename;

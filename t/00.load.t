@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 00.load.t,v 1.1 2006/02/08 05:06:08 rocky Exp $
+# $Id: 00.load.t,v 1.1.1.1 2006/02/08 05:06:08 rocky Exp $
 
 use strict;
 BEGIN {

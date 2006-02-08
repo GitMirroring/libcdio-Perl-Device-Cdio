@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: types.swg,v 1.1 2006/02/08 05:06:08 rocky Exp $
+    $Id: types.swg,v 1.1.1.1 2006/02/08 05:06:08 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
 

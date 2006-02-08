@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 05.ops.t,v 1.1 2006/02/08 05:06:08 rocky Exp $
+# $Id: 05.ops.t,v 1.1.1.1 2006/02/08 05:06:08 rocky Exp $
 
 # Test running miscellaneous operations
 # No assumption about the CD-ROM drives is made, so

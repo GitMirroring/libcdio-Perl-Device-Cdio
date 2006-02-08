@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 06.image.t,v 1.1 2006/02/08 05:06:09 rocky Exp $
+# $Id: 06.image.t,v 1.1.1.1 2006/02/08 05:06:09 rocky Exp $
 
 # Test that we have image drivers
 
