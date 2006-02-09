@@ -1,6 +1,6 @@
 #!/usr/bin/perl -w
-# $Id: Build.PL,v 1.6 2006/02/09 07:43:44 rocky Exp $
-#    Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
+# $Id: Build.PL,v 1.7 2006/02/09 07:53:10 rocky Exp $
+#    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
 #    it under the terms of the GNU General Public License as published by
@@ -284,7 +284,7 @@ my $builder = $class->new(
     module_name         => 'Device::Cdio',
     add_to_cleanup      => [ 'Device-Cdio-*', 'tmp*'  ],
     dist_abstract       => 'CD Input and control library',
-    dist_author         => 'Rocky Bernstein <rocky@panix.com>',
+    dist_author         => 'Rocky Bernstein <rocky@cpan.org>',
     dist_version_from   => 'lib/Device/Cdio.pm',
     extra_linker_flags  => $pkgcfg{libs},
     extra_compiler_flags=> $ccflags,

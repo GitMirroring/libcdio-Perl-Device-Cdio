@@ -1,9 +1,9 @@
 package Device::Cdio;
 require 5.8.7;
 #
-#    $Id: Cdio.pm,v 1.3 2006/02/09 07:43:44 rocky Exp $
+#    $Id: Cdio.pm,v 1.4 2006/02/09 07:53:10 rocky Exp $
 #
-#    Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
+#    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
 #    it under the terms of the GNU General Public License as published by
@@ -109,7 +109,7 @@ use vars qw($VERSION $revision @EXPORT_OK @EXPORT @ISA %drivers);
 use perlcdio;
 use Device::Cdio::Util qw( _check_arg_count _extra_args _rearrange );
 
-$revision = '$Id: Cdio.pm,v 1.3 2006/02/09 07:43:44 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.4 2006/02/09 07:53:10 rocky Exp $';
 
 use warnings;
 use strict;
@@ -569,11 +569,11 @@ libcdio including the a manual and the API via doxygen.
 
 =head1 AUTHORS
 
-Rocky Bernstein C<< <rocky at panix.com> >>.
+Rocky Bernstein C<< <rocky at cpan.org> >>.
 
 =head1 COPYRIGHT
 
-Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
+Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by

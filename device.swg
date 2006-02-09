@@ -1,7 +1,7 @@
 /* -*- c -*-
-    $Id: device.swg,v 1.1 2006/02/08 05:06:07 rocky Exp $
+    $Id: device.swg,v 1.2 2006/02/09 07:53:10 rocky Exp $
 
-    Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
+    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
     This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by

@@ -1,7 +1,7 @@
 #!/usr/bin/perl -w
-#$Id: audio.pl,v 1.2 2006/02/08 13:42:39 rocky Exp $
+#$Id: audio.pl,v 1.3 2006/02/09 07:53:10 rocky Exp $
 #
-#    Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
+#    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
 #    it under the terms of the GNU General Public License as published by
@@ -33,7 +33,7 @@ use vars qw($0 $program $pause %opts);
 
 use strict;
 
-my $vcid ='$Id: audio.pl,v 1.2 2006/02/08 13:42:39 rocky Exp $';
+my $vcid ='$Id: audio.pl,v 1.3 2006/02/09 07:53:10 rocky Exp $';
 
 sub init() {
   use File::Basename;
