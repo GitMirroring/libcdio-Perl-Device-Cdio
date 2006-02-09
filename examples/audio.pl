@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: audio.pl,v 1.3 2006/02/09 07:53:10 rocky Exp $
+#$Id: audio.pl,v 1.4 2006/02/09 08:37:59 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -33,7 +33,7 @@ use vars qw($0 $program $pause %opts);
 
 use strict;
 
-my $vcid ='$Id: audio.pl,v 1.3 2006/02/09 07:53:10 rocky Exp $';
+my $vcid ='$Id: audio.pl,v 1.4 2006/02/09 08:37:59 rocky Exp $';
 
 sub init() {
   use File::Basename;
@@ -117,11 +117,14 @@ if ($ARGV[0]) {
     $d = Device::Cdio::Device->new($ARGV[0]);
     exit(1) if !defined($d);
 } else {
-    my @drives = Device::Cdio::get_devices_with_cap($perlcdio::FS_AUDIO);
-    if ((defined(@drives) && @drives >= 1) {
-	$d = Device::Cdio::Device->new($drive[0]);
-	if !defined($d) {
-	    print "Sorry having trouble opening $drive[0]\n";
+    # For audio any *has* to be set false.
+    my @drives = Device::Cdio::get_devices_with_cap(-capabilities=>
+						    $perlcdio::FS_AUDIO,
+						    -any=>0);
+    if (@drives >= 1) {
+	$d = Device::Cdio::Device->new($drives[0]);
+	if (!defined($d)) {
+	    print "Sorry having trouble opening $drives[0]\n";
 	    exit(1);
 	}
     } else {

@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: device_const.swg,v 1.2 2006/02/09 07:53:10 rocky Exp $
+    $Id: device_const.swg,v 1.3 2006/02/09 08:37:59 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -110,6 +110,16 @@
 %constant long int DRIVER_OP_BAD_PARAMETER = DRIVER_OP_BAD_PARAMETER;
 %constant long int DRIVER_OP_BAD_POINTER = DRIVER_OP_BAD_POINTER;
 %constant long int DRIVER_OP_NO_DRIVER  = DRIVER_OP_NO_DRIVER;
+
+%constant unsigned int FS_AUDIO = CDIO_FS_AUDIO;
+%constant unsigned int FS_HIGH_SIERRA = CDIO_FS_HIGH_SIERRA;
+%constant unsigned int FS_ISO_9660 = CDIO_FS_ISO_9660;
+%constant unsigned int FS_INTERACTIVE = CDIO_FS_INTERACTIVE;
+%constant unsigned int FS_HFS = CDIO_FS_HFS;
+%constant unsigned int FS_UFS = CDIO_FS_UFS;
+%constant unsigned int FS_EXT2 = CDIO_FS_EXT2;
+%constant unsigned int FS_ISO_HFS = CDIO_FS_ISO_HFS;
+%constant unsigned int FS_ISO_9660_INTERACTIVE = CDIO_FS_ISO_9660_INTERACTIVE;
 
 %constant unsigned int FS_ANAL_XA = CDIO_FS_ANAL_XA;
 %constant unsigned int FS_ANAL_MULTISESSION = CDIO_FS_ANAL_MULTISESSION;
