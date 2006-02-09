@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: Build.PL,v 1.5 2006/02/09 06:21:33 rocky Exp $
+# $Id: Build.PL,v 1.6 2006/02/09 07:43:44 rocky Exp $
 #    Copyright (C) 2006 Rocky Bernstein <rocky@panix.com>
 #
 #    This program is free software; you can redistribute it and/or modify
@@ -235,7 +235,7 @@ if (exists($pkgcfg{'modversion'})) {
 ", MIN_LIBCDIO_VERSION;
 	    exit 1;
 	} else {
-	    print "Good, I found libcdio version $lv insatalled.\n";
+	    print "Good, I found libcdio version $lv installed.\n";
 	    
 	}
     } else {
@@ -294,6 +294,7 @@ my $builder = $class->new(
         'Test::More'              => 0,
         'version'                 => 0,
     },
+    sign                => 1,
     swig_source         => [ 'perlcdio.swg' ],
 );
 
