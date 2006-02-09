@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: device_const.swg,v 1.3 2006/02/09 08:37:59 rocky Exp $
+    $Id: device_const.swg,v 1.4 2006/02/09 09:25:48 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -120,6 +120,11 @@
 %constant unsigned int FS_EXT2 = CDIO_FS_EXT2;
 %constant unsigned int FS_ISO_HFS = CDIO_FS_ISO_HFS;
 %constant unsigned int FS_ISO_9660_INTERACTIVE = CDIO_FS_ISO_9660_INTERACTIVE;
+%constant unsigned int FS_3DO = CDIO_FS_3DO;
+%constant unsigned int FS_XISO = CDIO_FS_XISO;
+%constant unsigned int FS_UDFX = CDIO_FS_UDFX;
+%constant unsigned int FS_UDF = CDIO_FS_UDF;
+%constant unsigned int FS_ISO_UDF = CDIO_FS_ISO_UDF;
 
 %constant unsigned int FS_ANAL_XA = CDIO_FS_ANAL_XA;
 %constant unsigned int FS_ANAL_MULTISESSION = CDIO_FS_ANAL_MULTISESSION;
