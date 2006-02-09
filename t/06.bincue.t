@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 06.bincue.t,v 1.1 2006/02/08 05:06:09 rocky Exp $
+# $Id: 06.bincue.t,v 1.2 2006/02/09 06:07:45 rocky Exp $
 
 #Test functioning of BIN/CUE image routines
 
@@ -43,7 +43,7 @@ ok(defined($model) && 'CDRWIN' eq $model, "get_hwinfo model");
 $result = Device::Cdio::is_device($cuefile);
 ok(!$result, "is_device(tocfile)");
 $result = $device->get_media_changed();
-ok(!$result, "binfile: get_media_changed");
+ok(!$result, "bincue: get_media_changed");
 if ($perlcdio::VERSION_NUM >= 77) {
     # There's a bug in libcdio 0.76 that causes these to crash
     $drc = $device->set_blocksize(2048);
