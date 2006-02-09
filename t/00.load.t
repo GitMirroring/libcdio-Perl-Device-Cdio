@@ -1,10 +1,12 @@
 #!/usr/bin/perl -w
-# $Id: 00.load.t,v 1.1 2006/02/08 05:06:08 rocky Exp $
+# $Id: 00.load.t,v 1.2 2006/02/09 19:09:21 rocky Exp $
 
 use strict;
 BEGIN {
-    push @INC, '../blib/lib';
+    chdir 't' if -d 't';
 }
+use lib '../lib';
+use blib;
 
 use Test::More tests => 1;
 

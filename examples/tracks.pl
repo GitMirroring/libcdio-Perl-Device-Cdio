@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: tracks.pl,v 1.2 2006/02/09 07:53:10 rocky Exp $
+#$Id: tracks.pl,v 1.3 2006/02/09 19:09:21 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -21,8 +21,10 @@
 ### Program to show CD information
 
 BEGIN {
-    push @INC, ('../blib/lib', '../blib/arch', 'blib/lib', 'blib/arch');
+    chdir 'example' if -d 'example';
 }
+use lib '../lib';
+use blib;
 
 use Device::Cdio;
 use Device::Cdio::Device;

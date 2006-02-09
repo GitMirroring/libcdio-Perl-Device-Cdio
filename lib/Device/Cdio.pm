@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.7;
 #
-#    $Id: Cdio.pm,v 1.4 2006/02/09 07:53:10 rocky Exp $
+#    $Id: Cdio.pm,v 1.5 2006/02/09 19:09:21 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -109,7 +109,7 @@ use vars qw($VERSION $revision @EXPORT_OK @EXPORT @ISA %drivers);
 use perlcdio;
 use Device::Cdio::Util qw( _check_arg_count _extra_args _rearrange );
 
-$revision = '$Id: Cdio.pm,v 1.4 2006/02/09 07:53:10 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.5 2006/02/09 19:09:21 rocky Exp $';
 
 use warnings;
 use strict;
@@ -282,7 +282,6 @@ sub get_devices_with_cap {
     $any = 1 if !defined($any);
     # There's a bug in the swig code in that the input parameters
     # are left on the stack
-    print "cap: $cap, any $any\n";
     my @ret = perlcdio::get_devices_with_cap($cap, $any);
     shift @ret; shift @ret;
     return @ret;
@@ -438,7 +437,7 @@ sub convert_drive_cap_misc {
     my (@p) = @_;
     my($bitmask) = _rearrange(['BITMASK'], @p);
 
-    my %result={};
+    my %result=();
     $result{DRIVE_CAP_ERROR} = 1
 	if $bitmask & $perlcdio::DRIVE_CAP_ERROR;
     $result{DRIVE_CAP_UNKNOWN} = 1

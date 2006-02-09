@@ -1,12 +1,16 @@
 #!/usr/bin/perl -w
-# $Id: 06.bincue.t,v 1.2 2006/02/09 06:07:45 rocky Exp $
+# $Id: 06.bincue.t,v 1.3 2006/02/09 19:09:21 rocky Exp $
 
 #Test functioning of BIN/CUE image routines
 
-BEGIN {
-    push @INC, ('../blib/lib', '../blib/arch', 'blib/lib', 'blib/arch');
-}
 use strict;
+
+BEGIN {
+    chdir 't' if -d 't';
+}
+use lib '../lib';
+use blib;
+
 use Device::Cdio::Device;
 use Test::Simple tests => 13;
 

@@ -9,10 +9,12 @@ audio.pl      show mostly audio (analog) controls. Can be used to play
 cdchange.pl:  A program to test if a CD has been changed since the last
 	      change test.
 
+drives.pl:    A program list CD-ROMs and CD properties in the drives.
+
 eject.pl      A program eject a CD from a CD-ROM drive and then close the door
 	      again.
 
 tracks.pl     A program to list track numbers and logical sector
 	      numbers of a Compact Disc
 
-$Id: README,v 1.1 2006/02/08 05:06:09 rocky Exp $
+$Id: README,v 1.2 2006/02/09 19:09:21 rocky Exp $

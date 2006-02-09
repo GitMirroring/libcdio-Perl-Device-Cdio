@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: device_const.swg,v 1.4 2006/02/09 09:25:48 rocky Exp $
+    $Id: device_const.swg,v 1.5 2006/02/09 19:09:21 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -139,5 +139,6 @@
 %constant unsigned int FS_ANAL_CVD = CDIO_FS_ANAL_CVD;
 %constant unsigned int FS_ANAL_XISO = CDIO_FS_ANAL_XISO;
 %constant unsigned int FS_MATCH_ALL = CDIO_FS_MATCH_ALL;
+%constant unsigned int FS_UNKNOWN = CDIO_FS_UNKNOWN;
 
 %mutable;

@@ -1,9 +1,15 @@
 #!/usr/bin/perl -w
-# $Id: 02.default.t,v 1.1 2006/02/08 05:06:09 rocky Exp $
+# $Id: 02.default.t,v 1.2 2006/02/09 19:09:21 rocky Exp $
 
 # Test getting default device
 
 use strict;
+BEGIN {
+    chdir 't' if -d 't';
+}
+use lib '../lib';
+use blib;
+
 use Device::Cdio::Device;
 use Test::Simple tests => 3;
 

@@ -1,7 +1,7 @@
 package Device::Cdio::Track;
 require 5.8.7;
 #
-#    $Id: Track.pm,v 1.3 2006/02/09 07:53:10 rocky Exp $
+#    $Id: Track.pm,v 1.4 2006/02/09 19:09:21 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -66,7 +66,7 @@ sub new {
       print "*** Expecting track to be an integer; got '$track'\n";
       return undef;
   } elsif ($track < 0 || $track > 200) {
-      print "*** Track number should e within 0 and 200; got '$track'\n";
+      print "*** Track number should be within 0 and 200; got '$track'\n";
       return undef;
   }
 

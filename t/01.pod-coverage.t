@@ -1,8 +1,9 @@
 #!/usr/bin/perl -T
-# $id$
+# $Id: 01.pod-coverage.t,v 1.2 2006/02/09 19:09:21 rocky Exp $
 
 use strict;
 BEGIN {
+    chdir '..' if ! -d 't';
     push @INC, ('blib/lib', 'blib/arch');
 }
 

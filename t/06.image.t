@@ -1,9 +1,16 @@
 #!/usr/bin/perl -w
-# $Id: 06.image.t,v 1.1 2006/02/08 05:06:09 rocky Exp $
+# $Id: 06.image.t,v 1.2 2006/02/09 19:09:21 rocky Exp $
 
 # Test that we have image drivers
 
 use strict;
+
+BEGIN {
+    chdir 't' if -d 't';
+}
+use lib '../lib';
+use blib;
+
 use Device::Cdio::Device;
 use Test::Simple tests => 6;
 

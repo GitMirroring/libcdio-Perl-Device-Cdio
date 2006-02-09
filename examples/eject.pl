@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: eject.pl,v 1.2 2006/02/09 07:53:10 rocky Exp $
+#$Id: eject.pl,v 1.3 2006/02/09 19:09:21 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -21,8 +21,10 @@
 # Program to Eject and close CD-ROM drive
 
 BEGIN {
-    push @INC, ('../blib/lib', '../blib/arch', 'blib/lib', 'blib/arch');
+    chdir 'example' if -d 'example';
 }
+use lib '../lib';
+use blib;
 
 use Device::Cdio;
 use Device::Cdio::Device;
