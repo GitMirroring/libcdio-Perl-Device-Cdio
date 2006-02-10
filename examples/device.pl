@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: device.pl,v 1.1 2006/02/09 19:09:21 rocky Exp $
+#$Id: device.pl,v 1.2 2006/02/10 01:58:05 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -34,7 +34,7 @@ use vars qw($0 $program $pause %opts);
 
 use strict;
 
-my $vcid ='$Id: device.pl,v 1.1 2006/02/09 19:09:21 rocky Exp $';
+my $vcid ='$Id: device.pl,v 1.2 2006/02/10 01:58:05 rocky Exp $';
 
 # Prints out drive capabilities
 sub print_drive_capabilities($$$) {
@@ -107,9 +107,6 @@ sub print_drive_capabilities($$$) {
 
 my ($d, $drive_name);
 
-printf "***Currently broken pending investigation...\n";
-exit 0;
-
 if ($ARGV[0]) {
     $drive_name=$ARGV[0];
     $d = Device::Cdio::Device->new(-source=>$drive_name);
@@ -126,6 +123,14 @@ if ($ARGV[0]) {
     }
 }
         
+my ($vendor, $model, $release, $drc) = $d->get_hwinfo();
+
+print "drive: $drive_name, vendor: $vendor, " .
+    "model: $model, release: $release\n";
+
+printf "***Remaining Currently broken pending investigation...\n";
+exit 0;
+
 my ($i_read_cap, $i_write_cap, $i_misc_cap) =  $d->get_drive_cap();
 print_drive_capabilities($i_read_cap, $i_write_cap, $i_misc_cap);
 

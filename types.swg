@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: types.swg,v 1.2 2006/02/09 07:53:10 rocky Exp $
+    $Id: types.swg,v 1.3 2006/02/10 01:58:05 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -31,7 +31,6 @@ typedef int int16_t;
 typedef int lba_t;
 typedef unsigned int track_t;
 typedef long int driver_return_code_t;
-typedef long int off_t;
 typedef long int ssize_t;
 typedef unsigned int cdio_drive_read_cap_t;
 typedef unsigned int cdio_drive_write_cap_t;

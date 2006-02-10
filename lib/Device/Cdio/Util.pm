@@ -1,7 +1,7 @@
 package Device::Cdio::Util;
 require 5.8.7;
 #
-#    $Id: Util.pm,v 1.3 2006/02/09 19:09:21 rocky Exp $
+#    $Id: Util.pm,v 1.4 2006/02/10 01:58:05 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -142,7 +142,7 @@ sub _simple_escape {
   $toencode;
 }
 
-1; # Magic true value requred at the end of a module
+1; # Magic true value required at the end of a module
 
 __END__
 

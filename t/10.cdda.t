@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 10.cdda.t,v 1.2 2006/02/09 19:09:21 rocky Exp $
+# $Id: 10.cdda.t,v 1.3 2006/02/10 01:58:05 rocky Exp $
 
 ##Test functioning CD-DA
 
@@ -14,8 +14,7 @@ use blib;
 use Device::Cdio::Device;
 use Test::Simple tests => 8;
 
-my $cuefile="data/cdda.cue";
-$cuefile = '../data/cdda.cue' if ! -f $cuefile;
+my $cuefile = '../data/cdda.cue';
 my $device = Device::Cdio::Device->new(-source=>$cuefile);
 $device->open($cuefile);
 my $result = $device->get_disc_mode();

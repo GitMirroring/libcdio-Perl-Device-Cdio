@@ -1,7 +1,7 @@
 package Device::Cdio::Track;
 require 5.8.7;
 #
-#    $Id: Track.pm,v 1.4 2006/02/09 19:09:21 rocky Exp $
+#    $Id: Track.pm,v 1.5 2006/02/10 01:58:05 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -255,7 +255,7 @@ sub is_track_green {
     return perlcdio::is_track_green($self->{device}, $self->{track});
 }
 
-1; # Magic true value requred at the end of a module
+1; # Magic true value required at the end of a module
 
 __END__
 

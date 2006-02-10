@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.7;
 #
-#    $Id: Cdio.pm,v 1.5 2006/02/09 19:09:21 rocky Exp $
+#    $Id: Cdio.pm,v 1.6 2006/02/10 01:58:05 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -109,7 +109,7 @@ use vars qw($VERSION $revision @EXPORT_OK @EXPORT @ISA %drivers);
 use perlcdio;
 use Device::Cdio::Util qw( _check_arg_count _extra_args _rearrange );
 
-$revision = '$Id: Cdio.pm,v 1.5 2006/02/09 19:09:21 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.6 2006/02/10 01:58:05 rocky Exp $';
 
 use warnings;
 use strict;
@@ -154,7 +154,7 @@ use Carp;
 =head2 close_tray 
 
 close_tray(drive=undef, driver_id=$perlcdio::DRIVER_UNKNOWN) 
- -> (drc, driver_id)
+ -> ($drc, $driver_id)
    
 close media tray in CD drive if there is a routine to do so. 
 
@@ -178,7 +178,7 @@ sub close_tray {
 
 =head2 get_default_device_driver
 
-get_default_device_driver(driver_id=DRIVER_DEVICE)->[device, driver]
+get_default_device_driver(driver_id=DRIVER_DEVICE)-> ($device, $driver)
 
 Return a string containing the default CD device if none is specified.
 if driver_id is DRIVER_UNKNOWN or DRIVER_DEVICE then find a suitable
