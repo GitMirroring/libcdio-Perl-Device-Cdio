@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: tracks.pl,v 1.3 2006/02/09 19:09:21 rocky Exp $
+#$Id: tracks.pl,v 1.4 2006/02/10 11:48:55 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -45,7 +45,12 @@ if ($ARGV[0]) {
     }
 }
         
-my $first_track = $d->get_first_track()->{track};
+my $t = $d->get_first_track();
+if (!defined($t)) {
+    print "Problem getting first track.\n";
+    exit(2);
+}
+my $first_track = $t->{track};
 my $num_tracks  = $d->get_num_tracks();
 my $last_track  = $first_track+$num_tracks-1;
 
