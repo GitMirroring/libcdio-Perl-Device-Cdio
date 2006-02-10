@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: device.swg,v 1.6 2006/02/10 13:07:14 rocky Exp $
+    $Id: device.swg,v 1.7 2006/02/10 13:19:29 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -18,14 +18,6 @@
     Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 */
 /* See <cdio/device.h> for more extensive documentation. */
-
-#ifdef __CYGWIN32__
-#define uint32_t long unsigned int
-#define int32_t     long int
-#else 
-#define int32_t  int
-#define uint32_t unsigned int
-#endif
 
 %include "device_const.swg"
 
