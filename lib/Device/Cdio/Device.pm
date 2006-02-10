@@ -1,7 +1,7 @@
 package Device::Cdio::Device;
 require 5.8.7;
 #
-#    $Id: Device.pm,v 1.5 2006/02/10 17:16:59 rocky Exp $
+#    $Id: Device.pm,v 1.6 2006/02/10 18:17:51 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -425,6 +425,22 @@ sub get_joliet_level {
     my($self,@p) = @_;
     return $perlcdio::BAD_PARAMETER if !_check_arg_count($#_, 0);
     return perlcdio::get_joliet_level($self->{cd});
+}
+
+=pod
+
+=head2 get_mcn
+
+get_mcn()->str
+       
+Get the media catalog number (MCN) from the CD.
+  
+=cut
+
+sub get_mcn {
+    my($self,@p) = @_;
+    return $perlcdio::BAD_PARAMETER if !_check_arg_count($#_, 0);
+    return perlcdio::get_mcn($self->{cd});
 }
 
 =pod

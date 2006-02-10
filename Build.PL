@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: Build.PL,v 1.11 2006/02/10 17:16:59 rocky Exp $
+# $Id: Build.PL,v 1.12 2006/02/10 18:17:51 rocky Exp $
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
@@ -306,7 +306,12 @@ if ('cygwin' eq $Config{osname} &&
     $Config{shrpenv} =~ m{\Aenv LD_RUN_PATH=(.*)\Z} ) {
     $ldflags .= " -L$1 -lperl";
     # Should we check the 32-ness?
-    $swig_flags = '-DNEED_LONG'
+    $swig_flags = '-DNEED_LONG';
+} elsif ('darwin' eq $Config{osname}) {
+    # This is just a guess from the python libcdio wrapper.
+    # If someone know what to do let me know. Perhaps nothing is needed?
+    # Right - on Darwan? Fuhgetaboutit!
+    $ldflags .= " -bundle -undefined suppress -flat_namespace";
 }
 
 my $class = Module::Build->subclass( code => $code );
