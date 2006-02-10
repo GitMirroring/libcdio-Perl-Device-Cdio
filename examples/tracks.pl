@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: tracks.pl,v 1.4 2006/02/10 11:48:55 rocky Exp $
+#$Id: tracks.pl,v 1.5 2006/02/10 13:39:24 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -22,9 +22,9 @@
 
 BEGIN {
     chdir 'example' if -d 'example';
+    use lib '../lib';
+    eval "use blib";  # if we fail keep going - maybe we have installed Cdio
 }
-use lib '../lib';
-use blib;
 
 use Device::Cdio;
 use Device::Cdio::Device;

@@ -1,5 +1,5 @@
 #=============================================================
-# $Id: Makefile,v 1.3 2006/02/09 16:46:27 rocky Exp $
+# $Id: Makefile,v 1.4 2006/02/10 13:39:24 rocky Exp $
 #=============================================================
 # Invariably there will be folks who just haven't gotten with 
 # the program. In fact they may never learn. This file is for them. 
@@ -27,3 +27,7 @@ $(BUILD_TARGETS): Build
 
 check: Build
 	perl Build test
+.PHONY: ChangeLog
+
+ChangeLog:
+	cvs2cl -W 450 --header cvs2cl_header --utc -w -I ChangeLog --usermap cvs2cl_usermap -P 

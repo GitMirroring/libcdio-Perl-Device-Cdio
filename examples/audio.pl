@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: audio.pl,v 1.5 2006/02/09 19:09:21 rocky Exp $
+#$Id: audio.pl,v 1.6 2006/02/10 13:39:24 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -25,9 +25,9 @@ use strict;
 
 BEGIN {
     chdir 'example' if -d 'example';
+    use lib '../lib';
+    eval "use blib";  # if we fail keep going - maybe we have installed Cdio
 }
-use lib '../lib';
-use blib;
 
 use Device::Cdio;
 use Device::Cdio::Device;
@@ -35,7 +35,7 @@ use Device::Cdio::Track;
 
 use vars qw($0 $program $pause %opts);
 
-my $vcid ='$Id: audio.pl,v 1.5 2006/02/09 19:09:21 rocky Exp $';
+my $vcid ='$Id: audio.pl,v 1.6 2006/02/10 13:39:24 rocky Exp $';
 
 sub init() {
   use File::Basename;
