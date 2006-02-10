@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perlcdio.swg,v 1.6 2006/02/10 13:19:29 rocky Exp $
+    $Id: perlcdio.swg,v 1.7 2006/02/10 17:16:59 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -515,6 +515,19 @@ Canonical value used for an invalid LBA.
 =item INVALID_LSN
 
 Canonical value used for an invalid LSN.
+
+=item INVALID_TRACK
+
+Canonical value used for an invalid track number. (Valid range 
+is 0 to 99.)
+
+=item LEADOUT_TRACK
+
+Canonical value for the "leadout" or track just after the last track. So 
+again this value is outside the range 0 to 99.
+The leadout track is often used to get the last LSN or LBA. The libcdio
+routines also allow the last actual track plus one as a synonym for the
+leadout track.
 
 =back 
 
