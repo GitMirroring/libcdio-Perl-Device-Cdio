@@ -1,7 +1,7 @@
 package Device::Cdio::Device;
-require 5.8.7;
+require 5.8.6;
 #
-#    $Id: Device.pm,v 1.6 2006/02/10 18:17:51 rocky Exp $
+#    $Id: Device.pm,v 1.7 2006/02/11 10:20:47 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #

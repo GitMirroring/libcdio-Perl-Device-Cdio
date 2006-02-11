@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: Build.PL,v 1.12 2006/02/10 18:17:51 rocky Exp $
+# $Id: Build.PL,v 1.13 2006/02/11 10:20:47 rocky Exp $
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
@@ -311,7 +311,7 @@ if ('cygwin' eq $Config{osname} &&
     # This is just a guess from the python libcdio wrapper.
     # If someone know what to do let me know. Perhaps nothing is needed?
     # Right - on Darwan? Fuhgetaboutit!
-    $ldflags .= " -bundle -undefined suppress -flat_namespace";
+    $ldflags .= " -bundle -flat_namespace";
 }
 
 my $class = Module::Build->subclass( code => $code );
