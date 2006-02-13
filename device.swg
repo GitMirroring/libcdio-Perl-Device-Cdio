@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: device.swg,v 1.10 2006/02/13 02:20:20 rocky Exp $
+    $Id: device.swg,v 1.11 2006/02/13 15:28:31 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -221,10 +221,10 @@ DeviceList_t cdio_get_devices (driver_id_t driver_id);
 */
     
 DeviceList_t get_devices_ret (driver_id_t driver_id, 
-			 driver_id_t *p_out_driver_id);
+			      driver_id_t *p_out_driver_id);
 %inline %{
 DeviceList_t get_devices_ret (driver_id_t driver_id, 
-			 driver_id_t *p_out_driver_id) {
+			      driver_id_t *p_out_driver_id) {
   *p_out_driver_id = driver_id;
   return cdio_get_devices_ret (p_out_driver_id);
  }

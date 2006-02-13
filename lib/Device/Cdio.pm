@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.6;
 #
-#    $Id: Cdio.pm,v 1.9 2006/02/13 02:20:20 rocky Exp $
+#    $Id: Cdio.pm,v 1.10 2006/02/13 15:28:31 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -128,7 +128,7 @@ use vars qw($VERSION $revision @EXPORT_OK @EXPORT @ISA %drivers);
 use perlcdio;
 use Device::Cdio::Util qw( _check_arg_count _extra_args _rearrange );
 
-$revision = '$Id: Cdio.pm,v 1.9 2006/02/13 02:20:20 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.10 2006/02/13 15:28:31 rocky Exp $';
 
 use warnings;
 use strict;
@@ -435,6 +435,24 @@ sub is_cuefile {
     return perlcdio::is_cuefile($file_name);
 }
 
+=pod 
+
+=head2 is_device
+
+is_device(source, driver_id=$perlcdio::DRIVER_UNKNOWN)->bool
+
+Return True if source refers to a real hardware CD-ROM.
+=cut
+
+sub is_device {
+
+    my (@p) = @_;
+    my($source, $driver_id) = _rearrange(['SOURCE', 'DRIVER_ID'], @p);
+
+    $driver_id=$perlcdio::DRIVER_UNKNOWN if !defined($driver_id);
+    return perlcdio::is_device($source, $driver_id);
+}
+
 =pod
 
 =head2 is_nrg
@@ -449,23 +467,6 @@ sub is_nrg {
     my (@p) = @_;
     my($file_name) = _rearrange(['NRGFILE'], @p);
     return perlcdio::is_nrg($file_name);
-}
-
-=pod
-
-=head2 is_device
-
-is_device(source, driver_id=$perlcdio::DRIVER_UNKNOWN)->bool
-
-Return True if source refers to a real hardware CD-ROM.
-=cut
-sub is_device {
-
-    my (@p) = @_;
-    my($source, $driver_id) = _rearrange(['SOURCE', 'DRIVER_ID'], @p);
-
-    $driver_id=$perlcdio::DRIVER_UNKNOWN if !defined($driver_id);
-    return perlcdio::is_device($source, $driver_id);
 }
 
 =pod
