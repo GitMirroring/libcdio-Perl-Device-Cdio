@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: device.swg,v 1.12 2006/02/24 23:16:45 rocky Exp $
+    $Id: device.swg,v 1.13 2006/02/25 22:19:27 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -266,7 +266,7 @@ get_devices_with_cap (unsigned int capabilities, bool b_any) {
   and speeds things up for libcdio as well.
 */
 DeviceList_t get_devices_with_cap_ret (unsigned int capabilities, bool b_any,
-				  driver_id_t *p_out_driver_id);
+				       driver_id_t *p_out_driver_id);
 %inline %{
 DeviceList_t
 get_devices_with_cap_ret (unsigned int capabilities, bool b_any,

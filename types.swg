@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: types.swg,v 1.6 2006/02/25 06:03:45 rocky Exp $
+    $Id: types.swg,v 1.7 2006/02/25 22:19:27 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -33,6 +33,7 @@
 #endif
 
 #define uint32_t LONG unsigned int
+#define uint16_t LONG unsigned int
 #define int32_t  LONG int
 #define uint8_t  unsigned char
 

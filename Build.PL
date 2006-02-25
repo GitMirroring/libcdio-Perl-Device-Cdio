@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: Build.PL,v 1.16 2006/02/25 06:03:45 rocky Exp $
+# $Id: Build.PL,v 1.17 2006/02/25 22:19:27 rocky Exp $
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
@@ -336,7 +336,8 @@ my $builder = $class->new(
 			      ['audio.swg', 'compat.swg', 'device.swg',
 			       'disc.swg', 'device_const.swg', 'disc.swg',
 			       'read.swg', 'track.swg', 'types.swg']],
-			     ['perliso9660.swg', []] ],
+			     ['perliso9660.swg', 
+			      ['types.swg']] ],
 			   );
 
 $builder->add_build_element('swig');
