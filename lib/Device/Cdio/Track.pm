@@ -1,7 +1,7 @@
 package Device::Cdio::Track;
 require 5.8.6;
 #
-#    $Id: Track.pm,v 1.8 2006/02/13 15:28:31 rocky Exp $
+#    $Id: Track.pm,v 1.9 2006/02/26 04:03:29 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -64,7 +64,7 @@ sub new {
 
   my $self = {};
   
-  if ($track !~ m/^\d+$/) {
+  if ($track !~ m{\A\d+\Z}) {
       print "*** Expecting track to be an integer; got '$track'\n";
       return undef;
   } elsif ($track < 0 || $track > 200) {
