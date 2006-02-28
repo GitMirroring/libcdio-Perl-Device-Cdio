@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660::IFS;
 require 5.8.6;
 #
-#    $Id: IFS.pm,v 1.2 2006/02/28 12:36:59 rocky Exp $
+#    $Id: IFS.pm,v 1.3 2006/02/28 12:41:26 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -95,7 +95,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: IFS.pm,v 1.2 2006/02/28 12:36:59 rocky Exp $';
+$revision = '$Id: IFS.pm,v 1.3 2006/02/28 12:41:26 rocky Exp $';
 
 $Device::Cdio::ISO9660::IFS::VERSION = $Device::Cdio::VERSION;
 
@@ -280,7 +280,7 @@ sub read_fuzzy_superblock {
 
 read_pvd()->pvd
 
-Read the Super block of an ISO 9660 image. This is the rimary Volume
+Read the Super block of an ISO 9660 image. This is the Primary Volume
 Descriptor (PVD) and perhaps a Supplemental Volume Descriptor if
 (Joliet) extensions are acceptable.
 
@@ -300,7 +300,7 @@ sub read_pvd {
 
 read_superblock(iso_mask=$libiso9660::EXTENSION_NONE)->bool
 
-Read the Super block of an ISO 9660 image. This is the rimary Volume
+Read the Super block of an ISO 9660 image. This is the Primary Volume
 Descriptor (PVD) and perhaps a Supplemental Volume Descriptor if
 (Joliet) extensions are acceptable.
 
@@ -314,6 +314,16 @@ sub read_superblock {
 
     return perliso9660::ifs_read_superblock($self->{iso9660}, $iso_mask);
 }
+
+=pod 
+
+=head2 seek_read
+
+seek_read(start, size)->(size, str)
+
+Seek to a position and then read n bytes. Size read is returned.
+
+=cut
 
 sub seek_read {
     my($self,@p) = @_;
