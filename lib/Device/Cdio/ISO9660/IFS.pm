@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660::IFS;
 require 5.8.6;
 #
-#    $Id: IFS.pm,v 1.8 2006/03/02 17:32:58 rocky Exp $
+#    $Id: IFS.pm,v 1.9 2006/03/02 18:00:35 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -95,7 +95,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: IFS.pm,v 1.8 2006/03/02 17:32:58 rocky Exp $';
+$revision = '$Id: IFS.pm,v 1.9 2006/03/02 18:00:35 rocky Exp $';
 
 $Device::Cdio::ISO9660::IFS::VERSION = $Device::Cdio::VERSION;
 
@@ -494,7 +494,7 @@ sub readdir {
     my @result = ();
     while (@values) {
 	push @result, Device::Cdio::ISO9660::stat_array_to_href(@values);
-	splice(@values, 0, 6);
+	splice(@values, 0, 5);
     }	    
     return @result;
 }

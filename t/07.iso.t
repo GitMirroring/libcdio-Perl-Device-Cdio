@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 07.iso.t,v 1.4 2006/03/02 17:32:58 rocky Exp $
+# $Id: 07.iso.t,v 1.5 2006/03/02 18:00:35 rocky Exp $
 
 # Test some low-level ISO9660 routines
 # This is basically the same thing as libcdio's testiso9660.c
@@ -89,7 +89,7 @@ SKIP:
 	if 'cygwin' eq $Config{osname};
 
     $dst = perliso9660::strncpy_pad("1_3", 5, $perliso9660::DCHARS);
-    ok($dst eq "1_3  l", "strncpy_pad DCHARS");
+    ok($dst eq "1_3  ", "strncpy_pad DCHARS");
 
     $dst = perliso9660::strncpy_pad("ABC!123", 2, $perliso9660::ACHARS);
     ok($dst eq "AB", "strncpy_pad ACHARS truncation");
