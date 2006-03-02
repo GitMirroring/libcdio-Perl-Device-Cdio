@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660;
 require 5.8.6;
 #
-#    $Id: ISO9660.pm,v 1.1 2006/03/01 21:39:10 rocky Exp $
+#    $Id: ISO9660.pm,v 1.2 2006/03/02 16:32:35 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -97,7 +97,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: ISO9660.pm,v 1.1 2006/03/01 21:39:10 rocky Exp $';
+$revision = '$Id: ISO9660.pm,v 1.2 2006/03/02 16:32:35 rocky Exp $';
 
 $Device::Cdio::ISO9660::VERSION = $Device::Cdio::VERSION;
 
@@ -262,6 +262,35 @@ sub name_translate {
     return perliso9660::name_translate_ext($filename, $joliet_level);
 }
 
+=pod
+
+=head2 stat_array_to_href
+
+stat_array_to_href(values)->href
+
+Convert a ISO 9660 array to an hash reference of the values.
+
+Used internally in convert from C code.
+
+Note, we modify the input parameter.
+
+=cut
+
+sub stat_array_to_href {
+    my $href = {};
+    $href->{filename} = shift @_;
+    $href->{LSN}      = shift @_;
+    $href->{size}     = shift @_;
+    $href->{sec_size} = shift @_;
+    $href->{is_dir}   = shift @_;
+    $href->{XA}       = shift @_;
+
+    # A string comparison is more robust than a numeric comparison.
+    # and some Perls seem to get a string 2 back from SWIG.
+    $href->{is_dir}   = $href->{is_dir} eq '2';
+    return $href;
+}
+ 
 =pod
 
 =head2 strncpy_pad
