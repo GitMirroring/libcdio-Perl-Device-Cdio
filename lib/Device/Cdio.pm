@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.6;
 #
-#    $Id: Cdio.pm,v 1.12 2006/02/26 04:03:29 rocky Exp $
+#    $Id: Cdio.pm,v 1.13 2006/03/02 07:20:19 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -124,7 +124,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: Cdio.pm,v 1.12 2006/02/26 04:03:29 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.13 2006/03/02 07:20:19 rocky Exp $';
 
 use warnings;
 use strict;
@@ -356,7 +356,7 @@ sub get_devices_with_cap {
 
 Like get_devices_with_cap but we return the driver we found as
 well. This is because often one wants to search for kind of drive and
-then *open* it afterwards. Giving the driver back facilitates this,
+then *open* it afterward. Giving the driver back facilitates this,
 and speeds things up for libcdio as well.
 
 =cut

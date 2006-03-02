@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660::IFS;
 require 5.8.6;
 #
-#    $Id: IFS.pm,v 1.5 2006/03/02 03:47:20 rocky Exp $
+#    $Id: IFS.pm,v 1.6 2006/03/02 07:20:19 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -95,7 +95,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: IFS.pm,v 1.5 2006/03/02 03:47:20 rocky Exp $';
+$revision = '$Id: IFS.pm,v 1.6 2006/03/02 07:20:19 rocky Exp $';
 
 $Device::Cdio::ISO9660::IFS::VERSION = $Device::Cdio::VERSION;
 
@@ -343,7 +343,7 @@ sub readdir {
 	$href->{LSN}      = $values[$i++];
 	$href->{size}     = $values[$i++];
 	$href->{sec_size} = $values[$i++];
-	$href->{is_dir}   = $values[$i++] == 2;
+	$href->{is_dir}   = $values[$i++] eq '2';
 	$href->{XA}       = $values[$i++];
 	push @result, $href;
     }
@@ -485,7 +485,7 @@ sub stat {
     $href->{LSN}      = $values[$i++];
     $href->{size}     = $values[$i++];
     $href->{sec_size} = $values[$i++];
-    $href->{is_dir}   = $values[$i++] == 2;
+    $href->{is_dir}   = $values[$i++] eq '2';
     $href->{XA}       = $values[$i++];
     return $href;
 }
