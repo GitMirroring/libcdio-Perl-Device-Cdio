@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660::IFS;
 require 5.8.6;
 #
-#    $Id: IFS.pm,v 1.7 2006/03/02 16:32:35 rocky Exp $
+#    $Id: IFS.pm,v 1.8 2006/03/02 17:32:58 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -95,7 +95,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: IFS.pm,v 1.7 2006/03/02 16:32:35 rocky Exp $';
+$revision = '$Id: IFS.pm,v 1.8 2006/03/02 17:32:58 rocky Exp $';
 
 $Device::Cdio::ISO9660::IFS::VERSION = $Device::Cdio::VERSION;
 
@@ -103,6 +103,7 @@ use warnings;
 use strict;
 use Exporter;
 use perliso9660;
+use perlcdio;
 use Carp;
 
 use vars qw($VERSION $revision @EXPORT_OK @EXPORT @ISA %drivers);
@@ -200,6 +201,10 @@ sub find_lsn {
       return undef;
     }
 
+    if ($perlcdio::VERSION_NUM <= 76) {
+	print "*** Routine available only in libcdio versions >= 0.76\n";
+	return undef;
+    }
     my @values = perliso9660::ifs_find_lsn($self->{iso9660}, $lsn);
     return Device::Cdio::ISO9660::stat_array_to_href(@values);
 }

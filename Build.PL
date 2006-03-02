@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: Build.PL,v 1.17 2006/02/25 22:19:27 rocky Exp $
+# $Id: Build.PL,v 1.18 2006/03/02 17:32:57 rocky Exp $
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
@@ -302,7 +302,7 @@ $ccflags .= try_cflags("-Wno-unused-value");
 $ccflags .= try_cflags("-Wno-unused-function");
 $ccflags .= try_cflags("-Wno-unused-variable");
 
-my $ldflags = "$pkgcfg{libs} -liso9660";
+my $ldflags = "$pkgcfg{libs} -liso9660 -liconv -lcdio";
 my $swig_flags='';
 if ('cygwin' eq $Config{osname} && 
     $Config{shrpenv} =~ m{\Aenv LD_RUN_PATH=(.*)\Z} ) {
