@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660;
 require 5.8.6;
 #
-#    $Id: ISO9660.pm,v 1.3 2006/03/02 18:00:35 rocky Exp $
+#    $Id: ISO9660.pm,v 1.4 2006/03/03 09:55:08 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -97,7 +97,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: ISO9660.pm,v 1.3 2006/03/02 18:00:35 rocky Exp $';
+$revision = '$Id: ISO9660.pm,v 1.4 2006/03/03 09:55:08 rocky Exp $';
 
 $Device::Cdio::ISO9660::VERSION = $Device::Cdio::VERSION;
 
@@ -282,10 +282,10 @@ sub stat_array_to_href {
     $href->{LSN}      = shift @_; return $href if !@_;
     $href->{size}     = shift @_; return $href if !@_;
     $href->{sec_size} = shift @_; return $href if !@_;
-    $href->{is_dir}   = shift @_; return $href if !@_;
+    $href->{is_dir}   = shift @_; 
 
     # A string comparison is more robust than a numeric comparison.
-    # and some Perls seem to get a string 2 back from SWIG.
+    # and some Perl interpreters seem to get a string 2 back from SWIG.
     $href->{is_dir}   = $href->{is_dir} eq '2';
     return $href;
 }
