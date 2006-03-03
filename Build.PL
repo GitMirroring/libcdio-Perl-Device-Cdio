@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: Build.PL,v 1.20 2006/03/03 03:17:18 rocky Exp $
+# $Id: Build.PL,v 1.21 2006/03/03 23:09:28 rocky Exp $
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
@@ -326,6 +326,7 @@ my $class = Module::Build->subclass( code => $code );
 my $builder = $class->new( 
     module_name         => 'Device::Cdio',
     add_to_cleanup      => [ 'Device-Cdio-*', 'tmp*'  ],
+    create_makefile_pl  => 'passthrough',
     dist_abstract       => 'CD Input and control library',
     dist_author         => 'Rocky Bernstein <rocky@cpan.org>',
     dist_version_from   => 'lib/Device/Cdio.pm',

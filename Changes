@@ -7,9 +7,11 @@ Revision history for Device-Cdio
 
 - Add version numbers for SWIG Perl modules
 
-- Add ISO9660::IFS regression test
+- Add ISO9660::IFS and ISO9660::FS regression tests
 
 - Better "Synopsis" documentation on IFS and FS.
+
+- add create_makefile_pl => passthrough for Makefile.PL compatibility
 
 0.2.0  Mar 2, 2006
 
@@ -61,4 +63,4 @@ this is straightforward based on continuing what's here.
 
 It was an incredible amount of work to get just this far.
 
-$Id: Changes,v 1.6 2006/03/03 22:34:25 rocky Exp $
+$Id: Changes,v 1.7 2006/03/03 23:09:28 rocky Exp $
