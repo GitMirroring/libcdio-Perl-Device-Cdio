@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.6;
 #
-#    $Id: Cdio.pm,v 1.13 2006/03/02 07:20:19 rocky Exp $
+#    $Id: Cdio.pm,v 1.14 2006/03/03 03:17:18 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -26,13 +26,9 @@ require 5.8.6;
 
 Device::Cdio - Base class for CD Input and Control library.
 
-=head1 VERSION
-
-This document describes Cdio version 0.2.0
-
 =cut 
 
-use version; $VERSION = qv('0.2.0');
+use version; $VERSION = qv('0.2.2');
 
 =pod 
 
@@ -124,7 +120,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: Cdio.pm,v 1.13 2006/03/02 07:20:19 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.14 2006/03/03 03:17:18 rocky Exp $';
 
 use warnings;
 use strict;
