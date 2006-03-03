@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 07.iso1.t,v 1.1 2006/03/03 09:55:08 rocky Exp $
+# $Id: 07.iso1.t,v 1.2 2006/03/03 21:01:43 rocky Exp $
 
 # Test of some ISO9660::IFS routines
 # This is similar to example/iso1.pl
@@ -27,7 +27,7 @@ my $iso_image_fname=File::Spec->catfile($ISO9660_IMAGE_PATH, "copying.iso");
 
 my $iso = Device::Cdio::ISO9660::IFS->new(-source=>$iso_image_fname);
   
-ok(defined($iso), "Open iso image $iso_image_fname") ;
+ok(defined($iso), "Open ISO 9660 image $iso_image_fname") ;
 
 ok($iso->get_application_id() eq 
 "MKISOFS ISO 9660/HFS FILESYSTEM BUILDER & CDRECORD CD-R/DVD CREATOR (C) 1993 E.YOUNGDALE (C) 1997 J.PEARSON/J.SCHILLING",
