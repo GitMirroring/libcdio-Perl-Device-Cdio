@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-#$Id: iso3.pl,v 1.2 2006/03/03 03:17:18 rocky Exp $
+#$Id: iso3.pl,v 1.3 2006/03/03 21:11:09 rocky Exp $
 #
 #  Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #  
@@ -88,7 +88,7 @@ binmode OUTPUT;
 my $blocks = POSIX::ceil($statbuf->{size} / $perlcdio::ISO_BLOCKSIZE);
 for (my $i = 0; $i < $blocks; $i++) {
     my $lsn = $statbuf->{LSN} + $i;
-    my $buf = $iso->seek_read ($lsn, 1);
+    my $buf = $iso->seek_read ($lsn);
 
     if (!defined($buf)) {
 	printf "Error reading ISO 9660 file %s at LSN %d\n",
