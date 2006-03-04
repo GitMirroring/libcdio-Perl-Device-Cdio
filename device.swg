@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: device.swg,v 1.15 2006/03/03 22:14:15 rocky Exp $
+    $Id: device.swg,v 1.16 2006/03/04 01:05:58 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -446,10 +446,10 @@ An exception is raised if we had an error.
 const HWInfo_t get_hwinfo ( const CdIo_t *p_cdio, int *drc);
 
 %inline %{
+static cdio_hwinfo_t hw_info;
 const 
 HWInfo_t get_hwinfo ( const CdIo_t *p_cdio, int *drc)
 {
-  static cdio_hwinfo_t hw_info;
   static const char *hwinfo[4] = {
     hw_info.psz_vendor,
     hw_info.psz_model,
