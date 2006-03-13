@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660;
 require 5.8.6;
 #
-#    $Id: ISO9660.pm,v 1.7 2006/03/03 22:51:40 rocky Exp $
+#    $Id: ISO9660.pm,v 1.8 2006/03/13 03:30:49 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -24,7 +24,7 @@ require 5.8.6;
 
 =head1 NAME
 
-Device::Cdio::ISO9660 - Module for ISO9660 handling
+Device::Cdio::ISO9660 - Module for ISO 9660 handling
 
 =head1 SYNOPSIS
 
@@ -92,7 +92,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: ISO9660.pm,v 1.7 2006/03/03 22:51:40 rocky Exp $';
+$revision = '$Id: ISO9660.pm,v 1.8 2006/03/13 03:30:49 rocky Exp $';
 
 $Device::Cdio::ISO9660::VERSION = $Device::Cdio::VERSION;
 
