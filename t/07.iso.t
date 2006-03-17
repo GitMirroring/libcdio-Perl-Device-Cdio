@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: 07.iso.t,v 1.11 2006/03/17 02:51:05 rocky Exp $
+# $Id: 07.iso.t,v 1.12 2006/03/17 16:52:46 rocky Exp $
 
 # Test some low-level ISO9660 routines
 # This is basically the same thing as libcdio's testiso9660.c
@@ -168,7 +168,9 @@ my ($bool, @new_tm) = perliso9660::get_dtime($dtime, 1);
 ### FIXME Don't know why the discrepancy, but there is an hour
 ### difference, perhaps daylight savings time.
 ### Versions before 0.77 have other bugs.
-$new_tm[2] = $tm[2]; 
+if ($perliso9660::VERSION_NUM < 77) {
+    $new_tm[2] = $tm[2]; 
+}
 
 ok(is_eq(\@new_tm, \@tm), 'get_dtime(set_dtime())');
 
