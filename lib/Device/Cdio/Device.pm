@@ -1,7 +1,7 @@
 package Device::Cdio::Device;
 require 5.8.6;
 #
-#    $Id: Device.pm,v 1.13 2006/03/23 13:20:33 rocky Exp $
+#    $Id: Device.pm,v 1.14 2006/03/23 16:18:25 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -479,7 +479,7 @@ sub get_mcn {
 
 =pod
 
-0=head2 get_media_changed
+=head2 get_media_changed
 
   get_media_changed() -> int
 

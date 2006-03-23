@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perliso9660.swg,v 1.17 2006/03/23 13:20:33 rocky Exp $
+    $Id: perliso9660.swg,v 1.18 2006/03/23 16:18:25 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -607,6 +607,7 @@ IsoStat_t *iso9660_ifs_stat_translate (iso9660_t *p_iso,
   pointers for the files inside that directory. The caller must free the
   returned result.
 */
+%newobject fs_readdir; // free malloc'd return value
 IsoStatList_t *fs_readdir (CdIo_t *p_cdio, const char psz_path[]);
 
 %inline %{
@@ -621,6 +622,7 @@ IsoStatList_t *fs_readdir (CdIo_t *p_cdio, const char psz_path[])
   pointers for the files inside that directory. The caller must free
   the returned result.
 */
+%newobject ifs_readdir; // free malloc'd return value
 IsoStatList_t *ifs_readdir (iso9660_t *p_iso, const char psz_path[]);
 
 %inline %{
