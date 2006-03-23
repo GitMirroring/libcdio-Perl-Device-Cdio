@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perliso9660.swg,v 1.16 2006/03/16 21:48:42 rocky Exp $
+    $Id: perliso9660.swg,v 1.17 2006/03/23 13:20:33 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -865,7 +865,7 @@ $VERSION = $Device::Cdio::VERSION;
 
 =head1 NAME
 
-perliso9660 - lower-level wrapper to libiso9660, the ISO 9660 library the CD Input and Control package
+perliso9660 - lower-level wrapper to libiso9660, the ISO 9660 library of the CD Input and Control package
 
 =head1 SYNOPSIS
 
