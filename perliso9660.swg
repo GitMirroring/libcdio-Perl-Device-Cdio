@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perliso9660.swg,v 1.18 2006/03/23 16:18:25 rocky Exp $
+    $Id: perliso9660.swg,v 1.19 2006/03/30 22:00:43 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -499,7 +499,7 @@ char *strncpy_pad(const char src[], size_t len, enum strncpy_pad_check _check);
 %inline %{
 char *
 strncpy_pad(const char src[], size_t len, enum strncpy_pad_check _check) {
-  char *dst = calloc(sizeof(char), len);
+  char *dst = calloc(sizeof(char), len+1);
   return iso9660_strncpy_pad(dst, src, len, _check);
 }
 %}
