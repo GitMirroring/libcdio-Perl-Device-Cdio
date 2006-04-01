@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perliso9660.swg,v 1.19 2006/03/30 22:00:43 rocky Exp $
+    $Id: perliso9660.swg,v 1.20 2006/04/01 11:35:28 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -19,7 +19,7 @@
     02110-1301 USA.
 */
 %define DOCSTRING 
-"This is a wrapper for The CD Input and Control library's ISO-9660 library
+"A Perl wrapper for The CD Input and Control library's ISO-9660 library
 See also the ISO-9660 specification. The freely available European
 equivalant standard is called ECMA-119."
 %enddef

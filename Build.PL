@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w
-# $Id: Build.PL,v 1.23 2006/03/04 01:05:58 rocky Exp $
+# $Id: Build.PL,v 1.24 2006/04/01 11:35:28 rocky Exp $
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
 #    This program is free software; you can redistribute it and/or modify
@@ -346,6 +346,8 @@ my $builder = $class->new(
 			       'disc.swg', 'device_const.swg', 'disc.swg',
 			       'read.swg', 'track.swg', 'types.swg']],
 			     ['perliso9660.swg', 
+			      ['types.swg']],
+			     ['perlmmc.swg', 
 			      ['types.swg']] ],
 			   );
 
