@@ -1,8 +1,15 @@
 Revision history for Device-Cdio
 
-0.2.4  ?? ??, 2006
+0.2.4  Aug 6, 2006
 
 - Fix bad allocation in strncpy_pad
+
+- Fix bugs in Device::Cdio::ISO9600::FS::readddir() and 
+  Device::Cdio::ISO9600::FS::find_lsn(). Thanks to Shannon.
+
+- Fix bug in strncpy_pad().
+
+- Start MMC interface
 
 - Small documentation and example changes
 
@@ -76,4 +83,4 @@ this is straightforward based on continuing what's here.
 
 It was an incredible amount of work to get just this far.
 
-$Id: Changes,v 1.9 2006/03/31 02:31:55 rocky Exp $
+$Id: Changes,v 1.10 2006/08/05 08:19:02 rocky Exp $

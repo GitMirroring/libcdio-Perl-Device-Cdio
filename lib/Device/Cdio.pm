@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.6;
 #
-#    $Id: Cdio.pm,v 1.19 2006/03/23 13:20:33 rocky Exp $
+#    $Id: Cdio.pm,v 1.20 2006/08/05 08:19:02 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -29,7 +29,7 @@ Device::Cdio - Module for CD Input and Control library.
 
 =cut 
 
-use version; $VERSION = qv('0.2.3');
+use version; $VERSION = qv('0.2.4');
 
 =pod 
 
@@ -111,7 +111,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: Cdio.pm,v 1.19 2006/03/23 13:20:33 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.20 2006/08/05 08:19:02 rocky Exp $';
 
 use warnings;
 use strict;
