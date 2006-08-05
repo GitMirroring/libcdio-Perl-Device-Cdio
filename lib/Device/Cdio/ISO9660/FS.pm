@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660::FS;
 require 5.8.6;
 #
-#    $Id: FS.pm,v 1.9 2006/03/23 13:20:33 rocky Exp $
+#    $Id: FS.pm,v 1.10 2006/08/05 08:02:57 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -92,7 +92,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: FS.pm,v 1.9 2006/03/23 13:20:33 rocky Exp $';
+$revision = '$Id: FS.pm,v 1.10 2006/08/05 08:02:57 rocky Exp $';
 
 $Device::Cdio::ISO9660::FS::VERSION = $Device::Cdio::VERSION;
 
@@ -126,11 +126,15 @@ sub find_lsn {
     return undef if _extra_args(@args);
 
     if (!defined($lsn)) {
-      print "*** An LSN paramater must be given\n";
+      print "*** An LSN parameter must be given\n";
       return undef;
     }
 
-    my @values = perliso9660::fs_find_lsn($self->{iso9660}, $lsn);
+    my @values = perliso9660::fs_find_lsn($self->{cd}, $lsn);
+
+    # Remove the two input parameters
+    splice(@values, 0, 2) if @values > 2;
+
     return Device::Cdio::ISO9660::stat_array_to_href(@values);
 }
 
@@ -189,7 +193,7 @@ sub readdir {
       return undef;
     }
 
-    my @values = perliso9660::fs_readdir($self->{iso9660}, $dirname);
+    my @values = perliso9660::fs_readdir($self->{cd}, $dirname);
 
     # Remove the two input parameters
     splice(@values, 0, 2) if @values > 2;
