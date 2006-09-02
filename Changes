@@ -1,6 +1,6 @@
 Revision history for Device-Cdio
 
-0.2.4  Aug 6, 2006
+0.2.4  Sept 2, 2006
 
 - Fix bad allocation in strncpy_pad
 
@@ -83,4 +83,4 @@ this is straightforward based on continuing what's here.
 
 It was an incredible amount of work to get just this far.
 
-$Id: Changes,v 1.10 2006/08/05 08:19:02 rocky Exp $
+$Id: Changes,v 1.11 2006/09/02 16:35:19 rocky Exp $
