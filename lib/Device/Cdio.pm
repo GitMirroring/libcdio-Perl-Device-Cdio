@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.6;
 #
-#    $Id: Cdio.pm,v 1.20 2006/08/05 08:19:02 rocky Exp $
+#    $Id: Cdio.pm,v 1.21 2006/09/02 13:04:42 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -111,7 +111,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: Cdio.pm,v 1.20 2006/08/05 08:19:02 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.21 2006/09/02 13:04:42 rocky Exp $';
 
 use warnings;
 use strict;
@@ -624,7 +624,7 @@ filesystems.
 L<perlcdio> is the lower-level interface to libcdio.
 
 L<http://www.gnu.org/software/libcdio/doxygen/files.html> is 
-documentation via doxygen for C<libiso9660>.
+documentation via doxygen for C<libcdio>.
 
 =head1 AUTHORS
 
