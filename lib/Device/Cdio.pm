@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.6;
 #
-#    $Id: Cdio.pm,v 1.21 2006/09/02 13:04:42 rocky Exp $
+#    $Id: Cdio.pm,v 1.22 2006/10/15 14:44:21 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -102,7 +102,7 @@ used. And if "driver_id" is not specified, a value of
 $perlcdio::DRIVER_UNKNOWN is used.
 
 The older, more traditional style of positional parameters is also
-supported. So the "have_driver example from above can also be written:
+supported. So the "have_driver" example from above can also be written:
 
     Device::Cdio::have_driver('GNU/Linux')
 
@@ -111,7 +111,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: Cdio.pm,v 1.21 2006/09/02 13:04:42 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.22 2006/10/15 14:44:21 rocky Exp $';
 
 use warnings;
 use strict;
