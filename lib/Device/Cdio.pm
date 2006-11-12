@@ -1,7 +1,7 @@
 package Device::Cdio;
 require 5.8.6;
 #
-#    $Id: Cdio.pm,v 1.23 2006/10/15 14:57:06 rocky Exp $
+#    $Id: Cdio.pm,v 1.24 2006/11/12 01:53:56 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -111,7 +111,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: Cdio.pm,v 1.23 2006/10/15 14:57:06 rocky Exp $';
+$revision = '$Id: Cdio.pm,v 1.24 2006/11/12 01:53:56 rocky Exp $';
 
 use warnings;
 use strict;
@@ -286,7 +286,7 @@ get_devices_ret($driver_id)->(@devices, $driver_id)
 
 Like get_devices, but we may change the p_driver_id if we were given
 $perlcdio::DRIVER_DEVICE or $perlcdio::DRIVER_UNKNOWN.  This is
-because often one wants to get a drive name and then *open* it
+because often one wants to get a drive name and then I<open> it
 afterwords. Giving the driver back facilitates this, and speeds things
 up for libcdio as well.
 
