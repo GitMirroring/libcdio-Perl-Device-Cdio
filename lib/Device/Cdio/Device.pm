@@ -1,7 +1,7 @@
 package Device::Cdio::Device;
 require 5.8.6;
 #
-#    $Id: Device.pm,v 1.14 2006/03/23 16:18:25 rocky Exp $
+#    $Id: Device.pm,v 1.15 2006/11/12 01:57:31 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -229,7 +229,7 @@ sub  get_arg {
 Get the default CD device.
 
 If the CD object has an opened CD, return the name of the device used.
-(In fact this is the same thing as issuing C<d->get_arg("source")>.
+(In fact this is the same thing as issuing C<d-E<gt>get_arg("source")>).
 
 If we haven't initialized a specific device driver, then find a
 suitable one and return the default device for that.  
