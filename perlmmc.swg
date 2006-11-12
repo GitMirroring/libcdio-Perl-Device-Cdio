@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perlmmc.swg,v 1.2 2006/04/01 16:18:25 rocky Exp $
+    $Id: perlmmc.swg,v 1.3 2006/11/12 01:32:17 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -495,6 +495,7 @@ typedef long int cdio_mmc_level_t;
 
 import Device::Cdio::VERSION;
 $VERSION = $Device::Cdio::VERSION;
+use strict;
 
 =pod
 

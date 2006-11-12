@@ -1,5 +1,5 @@
 #!/usr/bin/perl -w 
-#$Id: cdchange.pl,v 1.4 2006/02/10 13:39:24 rocky Exp $
+#$Id: cdchange.pl,v 1.5 2006/11/12 01:32:17 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -20,6 +20,8 @@
 
 ## Program to show CD media changing
 
+use strict;
+
 BEGIN {
     chdir 'example' if -d 'example';
     use lib '../lib';
@@ -30,8 +32,7 @@ use Device::Cdio;
 use Device::Cdio::Device;
 
 my $sleep_time = 15;
-
-my $d;
+my ($d, $drive_name);
 if ($ARGV[0]) {
     $drive_name=$ARGV[0];
     $d = Device::Cdio::Device->new(-source=>$drive_name);

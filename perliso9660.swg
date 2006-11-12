@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perliso9660.swg,v 1.20 2006/04/01 11:35:28 rocky Exp $
+    $Id: perliso9660.swg,v 1.21 2006/11/12 01:32:17 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -862,7 +862,7 @@ bool iso9660_ifs_is_xa (const iso9660_t * p_iso);
 
 import Device::Cdio::VERSION;
 $VERSION = $Device::Cdio::VERSION;
-
+use strict;
 =pod
 
 =head1 NAME

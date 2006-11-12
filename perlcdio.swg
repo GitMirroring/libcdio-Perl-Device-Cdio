@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perlcdio.swg,v 1.8 2006/03/03 03:17:18 rocky Exp $
+    $Id: perlcdio.swg,v 1.9 2006/11/12 01:32:17 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -79,7 +79,7 @@ the abstraction layer cdio.)
 %perlcode %{
 import Device::Cdio::VERSION;
 $VERSION = $Device::Cdio::VERSION;
-
+use strict;
 =pod
 
 =head1 NAME
