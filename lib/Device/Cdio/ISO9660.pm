@@ -1,7 +1,7 @@
 package Device::Cdio::ISO9660;
 require 5.8.6;
 #
-#    $Id: ISO9660.pm,v 1.11 2006/10/15 14:57:06 rocky Exp $
+#    $Id: ISO9660.pm,v 1.12 2006/12/03 00:31:16 rocky Exp $
 #
 #    Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 #
@@ -31,7 +31,7 @@ Device::Cdio::ISO9660 - Module for ISO 9660 handling
 
 This encapsulates IS9660 filesystem handling. This library however
 needs to be used in conjunction with L<Device::Cdio>,
-L<Device::Cdio::ISO9660::IFS> and L<Device::Cdio::ISO::FS>.
+L<Device::Cdio::ISO9660::IFS> and L<Device::Cdio::ISO9660::FS>.
 
     use Device::Cdio::ISO9660;
     $name = Device::Cdio::ISO9660::name_translate('COPYING.;1');
@@ -89,7 +89,7 @@ negative values will not get confused as a named parameter.
 
 =cut
 
-$revision = '$Id: ISO9660.pm,v 1.11 2006/10/15 14:57:06 rocky Exp $';
+$revision = '$Id: ISO9660.pm,v 1.12 2006/12/03 00:31:16 rocky Exp $';
 
 $Device::Cdio::ISO9660::VERSION = $Device::Cdio::VERSION;
 
