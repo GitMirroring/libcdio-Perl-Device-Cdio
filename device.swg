@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: device.swg,v 1.16 2006/03/04 01:05:58 rocky Exp $
+    $Id: device.swg,v 1.17 2007/01/18 07:23:39 rocky Exp $
 
     Copyright (C) 2006 Rocky Bernstein <rocky@cpan.org>
 
@@ -30,7 +30,7 @@
 typedef char ** DeviceList_t;
 %}
 
-%typemap(perl5,out) DeviceList_t {   
+%typemap(out) DeviceList_t {   
     // $1 is of type DeviceList_t
     char **p   = result;
     unsigned int num = 0;
@@ -412,7 +412,7 @@ int cdio_get_media_changed(CdIo_t *p_cdio);
 typedef char ** HWInfo_t;
 %}
 
-%typemap(perl5,out) HWInfo_t {   // All functions returning char ** 
+%typemap(out) HWInfo_t {   // All functions returning char ** 
                                 // get this typemap
     // $1 is of type char **
     char **p   = $1;
