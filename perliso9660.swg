@@ -1,5 +1,5 @@
 /* -*- c -*-
-    $Id: perliso9660.swg,v 1.22 2007/07/31 10:30:10 rocky Exp $
+    $Id: perliso9660.swg,v 1.23 2007/08/01 03:11:17 rocky Exp $
 
     Copyright (C) 2006, 2007 Rocky Bernstein <rocky@cpan.org>
 
@@ -452,7 +452,7 @@ char * name_translate(const char *psz_oldname);
 %inline %{
 char *
 name_translate(const char *psz_oldname) {
-  char *psz_newname=calloc(sizeof(char), strlen(psz_oldname));
+  char *psz_newname=calloc(sizeof(char), strlen(psz_oldname)+1);
   iso9660_name_translate(psz_oldname, psz_newname);
   return psz_newname;
 }
@@ -477,7 +477,7 @@ char * name_translate_ext(const char *psz_oldname, uint8_t i_joliet_level);
 %inline %{
 char * 
 name_translate_ext(const char *psz_oldname, uint8_t i_joliet_level) {
-  char *psz_newname=calloc(sizeof(char), strlen(psz_oldname));
+  char *psz_newname=calloc(sizeof(char), strlen(psz_oldname)+1);
   iso9660_name_translate_ext(psz_oldname, psz_newname, i_joliet_level);
   return psz_newname;
 }
